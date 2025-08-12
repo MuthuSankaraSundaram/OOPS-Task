@@ -1,0 +1,14 @@
+C:\Users\muthu.kuthalingam\Documents\SiddesTask\StudentMangementSystem\bin\Debug\net8.0\StudentMangementSystem.exe
+C:\Users\muthu.kuthalingam\Documents\SiddesTask\StudentMangementSystem\bin\Debug\net8.0\StudentMangementSystem.deps.json
+C:\Users\muthu.kuthalingam\Documents\SiddesTask\StudentMangementSystem\bin\Debug\net8.0\StudentMangementSystem.runtimeconfig.json
+C:\Users\muthu.kuthalingam\Documents\SiddesTask\StudentMangementSystem\bin\Debug\net8.0\StudentMangementSystem.dll
+C:\Users\muthu.kuthalingam\Documents\SiddesTask\StudentMangementSystem\bin\Debug\net8.0\StudentMangementSystem.pdb
+C:\Users\muthu.kuthalingam\Documents\SiddesTask\StudentMangementSystem\obj\Debug\net8.0\StudentMangementSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\muthu.kuthalingam\Documents\SiddesTask\StudentMangementSystem\obj\Debug\net8.0\StudentMangementSystem.AssemblyInfoInputs.cache
+C:\Users\muthu.kuthalingam\Documents\SiddesTask\StudentMangementSystem\obj\Debug\net8.0\StudentMangementSystem.AssemblyInfo.cs
+C:\Users\muthu.kuthalingam\Documents\SiddesTask\StudentMangementSystem\obj\Debug\net8.0\StudentMangementSystem.csproj.CoreCompileInputs.cache
+C:\Users\muthu.kuthalingam\Documents\SiddesTask\StudentMangementSystem\obj\Debug\net8.0\StudentMangementSystem.dll
+C:\Users\muthu.kuthalingam\Documents\SiddesTask\StudentMangementSystem\obj\Debug\net8.0\refint\StudentMangementSystem.dll
+C:\Users\muthu.kuthalingam\Documents\SiddesTask\StudentMangementSystem\obj\Debug\net8.0\StudentMangementSystem.pdb
+C:\Users\muthu.kuthalingam\Documents\SiddesTask\StudentMangementSystem\obj\Debug\net8.0\StudentMangementSystem.genruntimeconfig.cache
+C:\Users\muthu.kuthalingam\Documents\SiddesTask\StudentMangementSystem\obj\Debug\net8.0\ref\StudentMangementSystem.dll

@@ -1,0 +1,14 @@
+C:\Users\muthu.kuthalingam\Documents\SiddesTask\ReportGenerator\bin\Debug\net8.0\ReportGenerator.exe
+C:\Users\muthu.kuthalingam\Documents\SiddesTask\ReportGenerator\bin\Debug\net8.0\ReportGenerator.deps.json
+C:\Users\muthu.kuthalingam\Documents\SiddesTask\ReportGenerator\bin\Debug\net8.0\ReportGenerator.runtimeconfig.json
+C:\Users\muthu.kuthalingam\Documents\SiddesTask\ReportGenerator\bin\Debug\net8.0\ReportGenerator.dll
+C:\Users\muthu.kuthalingam\Documents\SiddesTask\ReportGenerator\bin\Debug\net8.0\ReportGenerator.pdb
+C:\Users\muthu.kuthalingam\Documents\SiddesTask\ReportGenerator\obj\Debug\net8.0\ReportGenerator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\muthu.kuthalingam\Documents\SiddesTask\ReportGenerator\obj\Debug\net8.0\ReportGenerator.AssemblyInfoInputs.cache
+C:\Users\muthu.kuthalingam\Documents\SiddesTask\ReportGenerator\obj\Debug\net8.0\ReportGenerator.AssemblyInfo.cs
+C:\Users\muthu.kuthalingam\Documents\SiddesTask\ReportGenerator\obj\Debug\net8.0\ReportGenerator.csproj.CoreCompileInputs.cache
+C:\Users\muthu.kuthalingam\Documents\SiddesTask\ReportGenerator\obj\Debug\net8.0\ReportGenerator.dll
+C:\Users\muthu.kuthalingam\Documents\SiddesTask\ReportGenerator\obj\Debug\net8.0\refint\ReportGenerator.dll
+C:\Users\muthu.kuthalingam\Documents\SiddesTask\ReportGenerator\obj\Debug\net8.0\ReportGenerator.pdb
+C:\Users\muthu.kuthalingam\Documents\SiddesTask\ReportGenerator\obj\Debug\net8.0\ReportGenerator.genruntimeconfig.cache
+C:\Users\muthu.kuthalingam\Documents\SiddesTask\ReportGenerator\obj\Debug\net8.0\ref\ReportGenerator.dll

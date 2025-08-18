@@ -3,15 +3,6 @@ using LibManagement;
  
 class Program
 {
-    static void BookUnavailable(Book book)
-    {
-        Console.WriteLine($"[EVENT] The book '{book.Title}' is now unavailable.");
-    }
- 
-    static void BorrowLimitReached(User user)
-    {
-        Console.WriteLine($"[EVENT] {user.Name} has reached their borrowing limit.");
-    }
     static void Main()
     {
    

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\muthu.kuthalingam\\Documents\\SiddesTask\\LibraryManagementSystem\\LibraryManagementSystem.csproj": {}
+    "C:\\Users\\muthu.kuthalingam\\Desktop\\OOPS\\OOPS-Task\\LibraryManagementSystem\\LibraryManagementSystem.csproj": {}
   },
   "projects": {
-    "C:\\Users\\muthu.kuthalingam\\Documents\\SiddesTask\\LibraryManagementSystem\\LibraryManagementSystem.csproj": {
+    "C:\\Users\\muthu.kuthalingam\\Desktop\\OOPS\\OOPS-Task\\LibraryManagementSystem\\LibraryManagementSystem.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\muthu.kuthalingam\\Documents\\SiddesTask\\LibraryManagementSystem\\LibraryManagementSystem.csproj",
+        "projectUniqueName": "C:\\Users\\muthu.kuthalingam\\Desktop\\OOPS\\OOPS-Task\\LibraryManagementSystem\\LibraryManagementSystem.csproj",
         "projectName": "LibraryManagementSystem",
-        "projectPath": "C:\\Users\\muthu.kuthalingam\\Documents\\SiddesTask\\LibraryManagementSystem\\LibraryManagementSystem.csproj",
+        "projectPath": "C:\\Users\\muthu.kuthalingam\\Desktop\\OOPS\\OOPS-Task\\LibraryManagementSystem\\LibraryManagementSystem.csproj",
         "packagesPath": "C:\\Users\\muthu.kuthalingam\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\muthu.kuthalingam\\Documents\\SiddesTask\\LibraryManagementSystem\\obj\\",
+        "outputPath": "C:\\Users\\muthu.kuthalingam\\Desktop\\OOPS\\OOPS-Task\\LibraryManagementSystem\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\muthu.kuthalingam\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -53,7 +53,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.118/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.119/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
